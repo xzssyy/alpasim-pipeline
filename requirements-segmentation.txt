@@ -1,0 +1,5 @@
+# Separate SegFormer environment. Install a compatible torch build for the machine.
+torch==2.8.0
+transformers==4.57.1
+numpy>=1.23,<3
+Pillow>=9.2,<13

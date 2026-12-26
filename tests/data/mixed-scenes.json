@@ -1,0 +1,22 @@
+[
+  {
+    "dataset": "lingxidrive",
+    "scene": "0000540.clip",
+    "path": "${LINGXIDRIVE_ROOT}"
+  },
+  {
+    "dataset": "lingxiplanner",
+    "scene": "20260630085756.record.00233_clip00",
+    "path": "${LINGXIPLANNER_ROOT}"
+  },
+  {
+    "dataset": "lingxidrive",
+    "path": "${LINGXIDRIVE_ROOT}/0000541.clip",
+    "start": 0,
+    "stop": 20
+  },
+  {
+    "dataset": "lingxiplanner",
+    "path": "${LINGXIPLANNER_ROOT}/20260630085756.record.00235"
+  }
+]
